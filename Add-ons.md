@@ -1,3 +1,9 @@
+##### Quick Navigation
+
+* [Game overhauls](#game-overhauls)
+* [Species](#species)
+* [Clothing / Item mods](#clothing--item-mods)
+
 ### Game overhauls
 
 | Mod | Author | Link | Version |
