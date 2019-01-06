@@ -25,6 +25,7 @@ The below mods work together with the Wardrobe without an add-on. The items will
 
 | Mod | Author | Link | Version |
 |---|---|---|---|
+| The Alrune Race | [Crow](https://steamcommunity.com/profiles/76561198143753934) | [PlayStarbound](https://community.playstarbound.com/resources/the-alrune-race-1-0.5633/)<br/>[Steam](https://steamcommunity.com/workshop/filedetails/?id=1610651987) | 1 |
 | Arachne Race | [Quintexial, Antyrus & others](https://community.playstarbound.com/resources/wip-arachne.5035/) | [PlayStarbound](https://community.playstarbound.com/resources/wip-arachne.5035/)<br/>[Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1164332913) | 1.10.6 |
 | Arsenalbound - Indix Race | [rooki1](https://community.playstarbound.com/members/rooki1.110589/) | [PlayStarbound](https://community.playstarbound.com/resources/arsenalbound-indix-race-mod.5270/)<br/>[Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1114822742) | 1.6 |
 | Arsenalbound - Lastree Race | [rooki1](https://community.playstarbound.com/members/rooki1.110589/) | [PlayStarbound](https://community.playstarbound.com/threads/arsenalbound-lastree-race-mod.143404/)<br/>[Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1380941596) | 1.22 |
