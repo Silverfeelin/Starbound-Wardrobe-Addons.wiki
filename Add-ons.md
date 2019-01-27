@@ -63,6 +63,7 @@ The below mods work together with the Wardrobe without an add-on. The items will
 
 | Mod | Author | Link | Version |
 |---|---|---|---|
+| Avali Plus | [FlyIN](https://steamcommunity.com/id/arcarcsolong) | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1636662922) | 1.0 |
 | Azure's Star Wars Weapons & Armour | [AzureAurora](https://steamcommunity.com/id/azureaurora) | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=838885235) | 2.0 |
 | Baby Stuff | [DrPvtSkittles](https://community.playstarbound.com/members/drpvtskittles.96422/) | [PlayStarbound](https://community.playstarbound.com/threads/baby-stuff.147244/)<br/>[Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1435262317) | 0.1 |
 | Batman n Bruce | [DrPvtSkittles](https://community.playstarbound.com/members/drpvtskittles.96422/) | [PlayStarbound](https://community.playstarbound.com/resources/batman-n-bruce.5192/)<br/>[Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1293306288) | 0.2 |
