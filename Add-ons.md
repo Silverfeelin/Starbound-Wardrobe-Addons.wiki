@@ -11,6 +11,7 @@ The below mods work together with the Wardrobe without an add-on. The items will
 
 | Mod | Author | Link |
 |---|---|---|
+| Deep Kingdom | [Darkarts3000](https://community.playstarbound.com/members/darkarts3000.933692/) | [PlayStarbound](https://community.playstarbound.com/resources/deep-kingdom.5561/)<br/>[Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1528780956) | 1.0 |
 | Felin | [Kawa](https://community.playstarbound.com/members/kawa.112963/) | [PlayStarbound](https://community.playstarbound.com/resources/felins.68/)<br/>[Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=729429063) |
 | Felin Costumes+ | [Kawa](https://community.playstarbound.com/members/kawa.112963/) | [PlayStarbound](https://community.playstarbound.com/resources/felin-costumes.2925/)<br/>[Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=729427301) |
 | Lucario Race | [Zancuco](https://community.playstarbound.com/members/zancuno.590896/) | [PlayStarbound](https://community.playstarbound.com/resources/lucario-race.4940/)<br/>[Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1356955138) |
