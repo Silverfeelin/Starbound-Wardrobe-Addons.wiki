@@ -11,7 +11,6 @@ The below mods work together with the Wardrobe without an add-on. The items will
 
 | Mod | Author | Link |
 |---|---|---|
-| Deep Kingdom | [Darkarts3000](https://community.playstarbound.com/members/darkarts3000.933692/) | [PlayStarbound](https://community.playstarbound.com/resources/deep-kingdom.5561/)<br/>[Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1528780956) | 1.0 |
 | Felin | [Kawa](https://community.playstarbound.com/members/kawa.112963/) | [PlayStarbound](https://community.playstarbound.com/resources/felins.68/)<br/>[Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=729429063) |
 | Felin Costumes+ | [Kawa](https://community.playstarbound.com/members/kawa.112963/) | [PlayStarbound](https://community.playstarbound.com/resources/felin-costumes.2925/)<br/>[Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=729427301) |
 | Lucario Race | [Zancuco](https://community.playstarbound.com/members/zancuno.590896/) | [PlayStarbound](https://community.playstarbound.com/resources/lucario-race.4940/)<br/>[Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1356955138) |
@@ -35,6 +34,7 @@ The below mods work together with the Wardrobe without an add-on. The items will
 | Blattra | [I Said No](https://community.playstarbound.com/members/i-said-no.70486/) | [PlayStarbound](https://community.playstarbound.com/resources/blattra.4903/)<br/>[Steam](https://steamcommunity.com/workshop/filedetails/?id=900225032) | 1.3 |
 | Bunnykin Race | [DrPvtSkittles](https://community.playstarbound.com/members/drpvtskittles.96422/) | [PlayStarbound](https://community.playstarbound.com/resources/bunnykin-race.825/)<br/>[Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=732452461) | 3.0 |
 | Clownkin Race | [DrPvtSkittles](https://community.playstarbound.com/members/drpvtskittles.96422/) | [PlayStarbound](https://community.playstarbound.com/resources/clownkin-race.5118/)<br/>[Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1223044195) | 0.2 |
+| Deep Kingdom | [Darkarts3000](https://community.playstarbound.com/members/darkarts3000.933692/) | [PlayStarbound](https://community.playstarbound.com/resources/deep-kingdom.5561/)<br/>[Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1528780956) | 1.0 |
 | Deerfolk Race | [killbent](https://steamcommunity.com/profiles/76561198153027314) | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1359257989) | 24 |
 | Draconis | [Notameme](https://community.playstarbound.com/members/notameme.752658/) | [PlayStarbound](https://community.playstarbound.com/resources/draconis-the-race-of-humanoid-dragons.4526/)<br/>[Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=868165595) | 1.4 |
 | Dreamers Race | [ice tears](https://steamcommunity.com/id/isabelasex) | [PlayStarbound](https://community.playstarbound.com/resources/dreamers-race.5258/)<br/>[Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1424584150) | 2.0 |
