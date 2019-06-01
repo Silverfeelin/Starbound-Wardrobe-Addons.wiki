@@ -71,7 +71,7 @@ The below mods work together with the Wardrobe without an add-on. The items will
 
 | Mod | Author | Add-on | Version |
 |---|---|---|---|
-| [Avali Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=1636662922) | [FlyIN](https://steamcommunity.com/id/arcarcsolong) | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1637533409) | 1.0 |
+| [Avali Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=1636662922) | [FlyIN](https://steamcommunity.com/id/arcarcsolong) | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1637533409) | 1.88.1 |
 | [Azure's Star Wars Weapons & Armour](https://steamcommunity.com/sharedfiles/filedetails/?id=838885235) | [AzureAurora](https://steamcommunity.com/id/azureaurora) | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1373963925) | 2.0 |
 | [Baby Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1435262317) | [DrPvtSkittles](https://community.playstarbound.com/members/drpvtskittles.96422/) | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1609649445) | 0.1 |
 | [Batman n Bruce](https://steamcommunity.com/sharedfiles/filedetails/?id=1293306288) | [DrPvtSkittles](https://community.playstarbound.com/members/drpvtskittles.96422/) | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1372954987) | 0.2 |
