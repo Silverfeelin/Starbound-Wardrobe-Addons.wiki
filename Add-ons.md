@@ -21,7 +21,7 @@ The below mods work together with the Wardrobe without an add-on. The items will
 | Mod | Author | Add-on | Version |
 |---|---|---|---|
 | [Frackin' Universe](https://steamcommunity.com/sharedfiles/filedetails/?id=729480149) | [Sayter & others](https://github.com/sayterdarkwynd/FrackinUniverse/graphs/contributors) | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1372369380) | 5.6.276 |
-| [Shellguard](https://steamcommunity.com/sharedfiles/filedetails/?id=1563376005) | [Travelling Merchant](https://steamcommunity.com/profiles/76561198020385589) | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1637618267) | 1.3 |
+| [Shellguard](https://steamcommunity.com/sharedfiles/filedetails/?id=1563376005) | [Travelling Merchant](https://steamcommunity.com/profiles/76561198020385589) | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1637618267) | 3.2.2 |
 
 ### Species
 
