@@ -7,6 +7,7 @@ The below mods work together with the Wardrobe without an add-on. The items will
 | [Felin](https://steamcommunity.com/sharedfiles/filedetails/?id=729429063) | [Kawa](https://community.playstarbound.com/members/kawa.112963/) |
 | [Felin Costumes+](https://steamcommunity.com/sharedfiles/filedetails/?id=729427301) | [Kawa](https://community.playstarbound.com/members/kawa.112963/) |
 | [Lucario Race](https://steamcommunity.com/sharedfiles/filedetails/?id=1356955138) | [Zancuco](https://community.playstarbound.com/members/zancuno.590896/) |
+| [Neki](https://steamcommunity.com/workshop/filedetails/?id=2611501999) | [Juni](https://steamcommunity.com/profiles/76561198977838589/) |
 | [The Tauren of Warcraft](https://steamcommunity.com/sharedfiles/filedetails/?id=1327392829) | [Valkyrion](https://steamcommunity.com/id/ValkyrionSilvermoon) |
 
 ### Add-ons
